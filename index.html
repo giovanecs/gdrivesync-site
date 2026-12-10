@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>gdrivesync — Cliente Google Drive nativo para Linux</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #3b82f6; --border: #334155; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 3rem 1.25rem; }
+    main { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2.25rem; }
+    .logo { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1.25rem; }
+    h1 { font-size: 1.9rem; }
+    h2 { font-size: 1.2rem; margin: 1.75rem 0 0.6rem; color: #93c5fd; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 1.35rem; margin-top: 0.5rem; }
+    li { margin-bottom: 0.4rem; }
+    nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    a { color: #60a5fa; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 87.3 78" width="44" height="40" aria-hidden="true">
+        <path d="M6.6 66.85l3.85 6.65c.8 1.4 1.95 2.5 3.3 3.3l13.75-23.8H0c0 1.55.4 3.1 1.2 4.5z" fill="#0066da"/>
+        <path d="M43.65 25L29.9 1.2c-1.35.8-2.5 1.9-3.3 3.3L1.2 48.5a9.06 9.06 0 0 0-1.2 4.5h27.5z" fill="#00ac47"/>
+        <path d="M73.55 76.8c1.35-.8 2.5-1.9 3.3-3.3l1.6-2.75 7.65-13.25c.8-1.4 1.2-2.95 1.2-4.5H59.8l5.85 11.5z" fill="#ea4335"/>
+        <path d="M43.65 25L57.4 1.2C56.05.4 54.5 0 52.9 0H34.4c-1.6 0-3.15.45-4.5 1.2z" fill="#00832d"/>
+        <path d="M59.8 53H27.5L13.75 76.8c1.35.8 2.9 1.2 4.5 1.2h50.8c1.6 0 3.15-.45 4.5-1.2z" fill="#2684fc"/>
+        <path d="M73.4 26.5l-12.7-22c-.8-1.4-1.95-2.5-3.3-3.3L43.65 25 59.8 53h27.45c0-1.55-.4-3.1-1.2-4.5z" fill="#ffba00"/>
+      </svg>
+      <h1>gdrivesync</h1>
+    </div>
+
+    <p>
+      <strong>gdrivesync</strong> é um aplicativo desktop nativo para Linux escrito em Rust que sincroniza
+      arquivos bidirecionalmente entre o computador local e o Google Drive.
+    </p>
+
+    <h2>Recursos principais</h2>
+    <ul>
+      <li>Sincronização bidirecional 3-vias com preservação segura de conflitos e envio de exclusões para a Lixeira.</li>
+      <li>Sincronização seletiva de pastas (incluir ou excluir diretórios específicos do Meu Drive).</li>
+      <li>Atalhos locais para Google Docs, Sheets e Slides que abrem diretamente no navegador.</li>
+      <li>Daemon leve em segundo plano (<code>systemd --user</code>) + ícone na barra superior + interface GTK4/Libadwaita.</li>
+      <li>Comunicação direta entre a máquina do usuário e a Google Drive API v3, sem servidores intermediários.</li>
+    </ul>
+
+    <h2>Como seus dados são utilizados</h2>
+    <p>
+      O aplicativo roda integralmente no computador do usuário. Nenhum arquivo, metadado ou token OAuth2 é enviado
+      a servidores de terceiros — toda comunicação ocorre diretamente entre o seu computador Linux e os servidores
+      oficiais da Google.
+    </p>
+
+    <nav>
+      <a href="./">Página inicial</a>
+      <a href="./privacy.html">Política de Privacidade</a>
+      <a href="./terms.html">Termos de Serviço</a>
+    </nav>
+  </main>
+</body>
+</html>

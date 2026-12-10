@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — gdrivesync</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --border: #334155; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 3rem 1.25rem; }
+    main { max-width: 780px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2.25rem; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    h2 { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; color: #93c5fd; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 1.35rem; margin-top: 0.4rem; }
+    li { margin-bottom: 0.4rem; }
+    nav { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); display: flex; gap: 1.25rem; }
+    a { color: #60a5fa; text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — gdrivesync</h1>
+    <p class="updated">Última atualização: 10 de dezembro de 2026</p>
+
+    <h2>1. Natureza do aplicativo</h2>
+    <p>
+      O <strong>gdrivesync</strong> é um aplicativo cliente desktop local para Linux que realiza sincronização
+      direta entre uma pasta escolhida pelo usuário no computador e a sua conta do Google Drive através da
+      API oficial Google Drive v3.
+    </p>
+
+    <h2>2. Dados acessados</h2>
+    <p>Ao autorizar o aplicativo via OAuth 2.0 (escopo <code>https://www.googleapis.com/auth/drive</code>), o gdrivesync acessa exclusivamente:</p>
+    <ul>
+      <li>Informações básicas do perfil e cota de armazenamento do Google Drive (nome, e-mail e espaço disponível);</li>
+      <li>Arquivos, pastas e metadados do Google Drive necessários para sincronizar com a pasta local configurada pelo usuário.</li>
+    </ul>
+
+    <h2>3. Armazenamento e compartilhamento de dados</h2>
+    <ul>
+      <li><strong>Zero coleta externa:</strong> o gdrivesync não possui servidores próprios, telemetria, analytics ou envio de dados para terceiros.</li>
+      <li><strong>Armazenamento local seguro:</strong> os tokens OAuth2 ficam guardados localmente no chaveiro do sistema (Freedesktop Secret Service — GNOME Keyring / KWallet) ou em arquivo local protegido (<code>0600</code>). O estado de sincronização fica em um banco SQLite local no diretório do usuário.</li>
+      <li><strong>Transferência direta:</strong> todas as requisições trafegam criptografadas (HTTPS/TLS) diretamente entre a máquina do usuário e os servidores da Google.</li>
+    </ul>
+
+    <h2>4. Revogação e exclusão de dados</h2>
+    <p>
+      Você pode desconectar sua conta a qualquer momento pelo aplicativo (<code>gdrivesync logout</code> ou botão
+      <em>Sair</em> na interface) e revogar o acesso em
+      <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>.
+      Para remover o banco de estado local, apague <code>~/.local/share/gdrivesync</code> e <code>~/.config/gdrivesync</code>.
+    </p>
+
+    <h2>5. Contato</h2>
+    <p>Em caso de dúvidas sobre privacidade, entre em contato pelo e-mail: <strong>gout-dimple-shelf@duck.com</strong>.</p>
+
+    <nav>
+      <a href="./">Página inicial</a>
+      <a href="./privacy.html">Política de Privacidade</a>
+      <a href="./terms.html">Termos de Serviço</a>
+    </nav>
+  </main>
+</body>
+</html>
